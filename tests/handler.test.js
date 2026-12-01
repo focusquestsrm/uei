@@ -107,7 +107,7 @@ test('invalid input is rejected without posting or reserving', async () => {
     state: { state: 'PR' },
     address: { address: 'Main Street' },
     zip: { campus: 'bakersfield', program: 'dental-assistant', zip: '10001' },
-    selection: { campus: 'oceanside', program: 'hvac', zip: campusConfig.campuses.find((c) => c.id === 'oceanside').zips[0] },
+    selection: { campus: 'gardena', program: 'medical-assistant', zip: campusConfig.campuses.find((c) => c.id === 'gardena').zips[0] },
     consentUrl: { consentUrl: 'https://evil.test/' },
     submissionId: { submissionId: 'short' }
   };
